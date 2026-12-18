@@ -1,0 +1,14 @@
+{
+  "name": "clouddesk-backend",
+  "version": "0.1.0",
+  "description": "CloudDesk account API, device registry and WebSocket signaling server (zero runtime dependencies)",
+  "license": "MIT",
+  "private": true,
+  "main": "src/server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/server.js",
+    "migrate": "node src/migrate-cli.js",
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\""
+  }
+}

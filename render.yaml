@@ -1,0 +1,47 @@
+# CloudDesk backend — one-click Render Blueprint (free tier).
+# Full claim steps + honest free-tier limits: Documentation/DEPLOY-SAME-ACCOUNT.md
+#
+# What this creates: ONE free web service running Backend/ + SignalingServer/
+# (accounts, device registry, WebSocket signaling, /healthz). No database add-on:
+# the backend uses node:sqlite, and on Render's free tier that file is EPHEMERAL
+# (wiped on every spin-down/restart/redeploy — accounts must re-register).
+# Render terminates TLS, so clients use https://<name>.onrender.com and wss://…/ws.
+services:
+  - type: web
+    name: clouddesk-backend
+    runtime: node
+    plan: free
+    region: singapore # closest Render region to PH / a China cloud PC; change before first deploy if you prefer
+    # No rootDir: Backend/src/app.js requires ../../SignalingServer, so commands run from the repo root.
+    buildCommand: cd Backend && npm install --omit=dev --ignore-scripts
+    startCommand: node --disable-warning=ExperimentalWarning Backend/src/server.js
+    healthCheckPath: /healthz
+    envVars:
+      # node:sqlite needs Node >= 22.13 (Backend/package.json engines). Pinned exactly so a
+      # future Render default can't silently change the runtime under us.
+      - key: NODE_VERSION
+        value: 22.14.0
+      - key: NODE_ENV
+        value: production
+      - key: CLOUDDESK_HOST
+        value: 0.0.0.0
+      # Render's proxy terminates TLS and sets X-Forwarded-For; trust it for real client IPs
+      # (rate limiting) and HSTS. Do NOT set PORT/CLOUDDESK_PORT — Render injects PORT and
+      # the server falls back to it.
+      - key: CLOUDDESK_TRUST_PROXY
+        value: "1"
+      # Ephemeral on the free tier (no persistent disk). /tmp is always writable.
+      - key: CLOUDDESK_DATA_DIR
+        value: /tmp/clouddesk-data
+      # Stable across restarts even though the DB is wiped. Render generates it once;
+      # it is never stored in this repo.
+      - key: CLOUDDESK_JWT_SECRET
+        generateValue: true
+      # Free public STUN so devices can discover their public address (direct P2P).
+      # This is NOT a TURN relay — see the TURN section in DEPLOY-SAME-ACCOUNT.md.
+      - key: CLOUDDESK_STUN_URLS
+        value: stun:stun.l.google.com:19302
+      # Optional, add later in the Render dashboard (Environment tab) — deliberately not
+      # declared here so the one-click deploy never blocks asking for values:
+      #   CLOUDDESK_TURN_URLS + CLOUDDESK_TURN_SECRET  (coturn-compatible relay only, see doc)
+      #   CLOUDDESK_SMTP_HOST/PORT/USER/PASS/FROM      (password-reset email; without it resets can't be delivered)

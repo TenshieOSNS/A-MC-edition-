@@ -1,0 +1,10 @@
+# Runtime data (SQLite DB, generated jwt.secret, outbox.log) — never commit.
+data/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+jwt.secret
+outbox.log
+node_modules/
+.env
