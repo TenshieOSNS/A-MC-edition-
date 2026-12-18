@@ -1,0 +1,19 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material must never be committed
+keystore.properties
+*.jks
+*.keystore
+
+# Build outputs (never commit APKs; a release is produced by CI/the operator)
+*.apk
+*.aab
+*.ap_

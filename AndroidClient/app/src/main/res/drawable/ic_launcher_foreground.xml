@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple original mark: a monitor with a cloud cut into it, on the Midnight palette. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#4F8CFF"
+        android:pathData="M24,30 h60 a6,6 0 0,1 6,6 v34 a6,6 0 0,1 -6,6 h-60 a6,6 0 0,1 -6,-6 v-34 a6,6 0 0,1 6,-6 z" />
+    <path
+        android:fillColor="#0B0D12"
+        android:pathData="M24,36 h60 v34 h-60 z" />
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M40,62 a8,8 0 0,1 1,-15.8 a11,11 0 0,1 21,2.3 A7.5,7.5 0 0,1 66,62 z" />
+    <path
+        android:fillColor="#4F8CFF"
+        android:pathData="M48,78 h12 l3,7 h-18 z" />
+</vector>

@@ -1,0 +1,707 @@
+{
+ "note": "W3C code -> Windows set-1 scan code. Non-extended entries are cross-checked against linux/input-event-codes.h by Tests/keys.test.js.",
+ "keys": [
+  {
+   "code": "KeyA",
+   "scan": 30,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyB",
+   "scan": 48,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyC",
+   "scan": 46,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyD",
+   "scan": 32,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyE",
+   "scan": 18,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyF",
+   "scan": 33,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyG",
+   "scan": 34,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyH",
+   "scan": 35,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyI",
+   "scan": 23,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyJ",
+   "scan": 36,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyK",
+   "scan": 37,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyL",
+   "scan": 38,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyM",
+   "scan": 50,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyN",
+   "scan": 49,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyO",
+   "scan": 24,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyP",
+   "scan": 25,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyQ",
+   "scan": 16,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyR",
+   "scan": 19,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyS",
+   "scan": 31,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyT",
+   "scan": 20,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyU",
+   "scan": 22,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyV",
+   "scan": 47,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyW",
+   "scan": 17,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyX",
+   "scan": 45,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyY",
+   "scan": 21,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "KeyZ",
+   "scan": 44,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Digit1",
+   "scan": 2,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Digit2",
+   "scan": 3,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Digit3",
+   "scan": 4,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Digit4",
+   "scan": 5,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Digit5",
+   "scan": 6,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Digit6",
+   "scan": 7,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Digit7",
+   "scan": 8,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Digit8",
+   "scan": 9,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Digit9",
+   "scan": 10,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Digit0",
+   "scan": 11,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Minus",
+   "scan": 12,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Equal",
+   "scan": 13,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Backspace",
+   "scan": 14,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Tab",
+   "scan": 15,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "BracketLeft",
+   "scan": 26,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "BracketRight",
+   "scan": 27,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Enter",
+   "scan": 28,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Semicolon",
+   "scan": 39,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Quote",
+   "scan": 40,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Backquote",
+   "scan": 41,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Backslash",
+   "scan": 43,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Comma",
+   "scan": 51,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Period",
+   "scan": 52,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Slash",
+   "scan": 53,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "IntlBackslash",
+   "scan": 86,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Space",
+   "scan": 57,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Escape",
+   "scan": 1,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "ShiftLeft",
+   "scan": 42,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "ShiftRight",
+   "scan": 54,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "ControlLeft",
+   "scan": 29,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "AltLeft",
+   "scan": 56,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "CapsLock",
+   "scan": 58,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "NumLock",
+   "scan": 69,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "ScrollLock",
+   "scan": 70,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "ControlRight",
+   "scan": 29,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "AltRight",
+   "scan": 56,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "MetaLeft",
+   "scan": 91,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "MetaRight",
+   "scan": 92,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "ContextMenu",
+   "scan": 93,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "F1",
+   "scan": 59,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F2",
+   "scan": 60,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F3",
+   "scan": 61,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F4",
+   "scan": 62,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F5",
+   "scan": 63,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F6",
+   "scan": 64,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F7",
+   "scan": 65,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F8",
+   "scan": 66,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F9",
+   "scan": 67,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F10",
+   "scan": 68,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F11",
+   "scan": 87,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F12",
+   "scan": 88,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F13",
+   "scan": 100,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F14",
+   "scan": 101,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F15",
+   "scan": 102,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F16",
+   "scan": 103,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F17",
+   "scan": 104,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F18",
+   "scan": 105,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F19",
+   "scan": 106,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F20",
+   "scan": 107,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F21",
+   "scan": 108,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F22",
+   "scan": 109,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F23",
+   "scan": 110,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "F24",
+   "scan": 118,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Home",
+   "scan": 71,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "ArrowUp",
+   "scan": 72,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "PageUp",
+   "scan": 73,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "ArrowLeft",
+   "scan": 75,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "ArrowRight",
+   "scan": 77,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "End",
+   "scan": 79,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "ArrowDown",
+   "scan": 80,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "PageDown",
+   "scan": 81,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "Insert",
+   "scan": 82,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "Delete",
+   "scan": 83,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "Numpad0",
+   "scan": 82,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Numpad1",
+   "scan": 79,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Numpad2",
+   "scan": 80,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Numpad3",
+   "scan": 81,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Numpad4",
+   "scan": 75,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Numpad5",
+   "scan": 76,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Numpad6",
+   "scan": 77,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Numpad7",
+   "scan": 71,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Numpad8",
+   "scan": 72,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "Numpad9",
+   "scan": 73,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "NumpadAdd",
+   "scan": 78,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "NumpadSubtract",
+   "scan": 74,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "NumpadMultiply",
+   "scan": 55,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "NumpadDecimal",
+   "scan": 83,
+   "extended": false,
+   "vk": 0
+  },
+  {
+   "code": "NumpadDivide",
+   "scan": 53,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "NumpadEnter",
+   "scan": 28,
+   "extended": true,
+   "vk": 0
+  },
+  {
+   "code": "PrintScreen",
+   "scan": 0,
+   "extended": false,
+   "vk": 44
+  },
+  {
+   "code": "Pause",
+   "scan": 0,
+   "extended": false,
+   "vk": 19
+  }
+ ]
+}

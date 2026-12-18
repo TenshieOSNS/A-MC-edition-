@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DEBUG test build: cleartext allowed so phone can reach home LAN server http://192.168.x.x:8080.
+     ServerUrl allows public http:// only after the in-app unencrypted warning is accepted (own cloud PC). Release forbids cleartext. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

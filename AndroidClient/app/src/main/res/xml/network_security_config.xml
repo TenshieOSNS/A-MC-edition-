@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Release: cleartext is never allowed. The debug source set overrides this file to
+     allow loopback http/ws for local development only (see src/debug). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

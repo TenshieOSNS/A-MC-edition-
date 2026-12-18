@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CloudDesk</string>
+    <string name="transfer_channel_name">File transfers</string>
+    <string name="transfer_channel_desc">Progress of files moving between this phone and your computer</string>
+    <string name="files_available_channel_name">Files from your computer</string>
+    <string name="files_available_channel_desc">Tells you when your computer sends files to this phone</string>
+</resources>

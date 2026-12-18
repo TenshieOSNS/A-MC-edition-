@@ -1,0 +1,124 @@
+{
+ "ok": [
+  {
+   "input": "docs",
+   "rootId": "docs",
+   "segments": []
+  },
+  {
+   "input": "docs/a.txt",
+   "rootId": "docs",
+   "segments": [
+    "a.txt"
+   ]
+  },
+  {
+   "input": "docs/sub dir/файл.txt",
+   "rootId": "docs",
+   "segments": [
+    "sub dir",
+    "файл.txt"
+   ]
+  },
+  {
+   "input": "docs/a.b.c",
+   "rootId": "docs",
+   "segments": [
+    "a.b.c"
+   ]
+  },
+  {
+   "input": "docs/.hidden",
+   "rootId": "docs",
+   "segments": [
+    ".hidden"
+   ]
+  },
+  {
+   "input": "docs/CONFIG.sys",
+   "rootId": "docs",
+   "segments": [
+    "CONFIG.sys"
+   ]
+  },
+  {
+   "input": "docs/conn.txt",
+   "rootId": "docs",
+   "segments": [
+    "conn.txt"
+   ]
+  },
+  {
+   "input": "docs/com10.txt",
+   "rootId": "docs",
+   "segments": [
+    "com10.txt"
+   ]
+  },
+  {
+   "input": "docs/aux_file",
+   "rootId": "docs",
+   "segments": [
+    "aux_file"
+   ]
+  },
+  {
+   "input": "Photos_2024-x/IMG 001.jpg",
+   "rootId": "Photos_2024-x",
+   "segments": [
+    "IMG 001.jpg"
+   ]
+  }
+ ],
+ "reject": [
+  "",
+  "/docs/a",
+  "docs//a",
+  "docs/./a",
+  "docs/../a",
+  "../docs",
+  "docs/a/..",
+  "docs\\a",
+  "docs/a\\..\\b",
+  "C:/x",
+  "docs/C:/x",
+  "docs/file.txt:stream",
+  "docs/file.txt::$DATA",
+  "docs/CON",
+  "docs/con.txt",
+  "docs/NUL.tar.gz",
+  "docs/Com1",
+  "docs/LPT9.log",
+  "docs/aux.",
+  "docs/a ",
+  "docs/a.",
+  "docs/a<b",
+  "docs/a>b",
+  "docs/a|b",
+  "docs/a?b",
+  "docs/a*b",
+  "docs/a\"b",
+  "docs/a\u0000b",
+  "docs/a\nb",
+  "docs/ab",
+  "docs/ab",
+  "docs/‮txt.exe",
+  "docs/a⁦b",
+  "\\\\?\\C:\\x",
+  "//server/share",
+  "docs/",
+  "docs/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "docs/...",
+  "my docs/a",
+  "ro ot",
+  "docs/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d/d",
+  "docs/PRN",
+  "docs/nul",
+  "docs/COM9.txt",
+  "docs/lpt1",
+  "docs\n/a",
+  "docs\n",
+  "docs/con\n",
+  "docs/a\n"
+ ]
+}
